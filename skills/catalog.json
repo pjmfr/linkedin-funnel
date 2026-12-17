@@ -1,0 +1,975 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "name": "brand-review",
+      "group": "Visuals",
+      "description": "Review a rendered graphic or visual system for message clarity, identity consistency and export quality; make fixes when requested.",
+      "path": "skills/brand-review/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/brand-review/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/brand-review/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "brand-system",
+      "group": "Visuals",
+      "description": "Establish or update a client's visual identity, reusable tokens and graphic conventions from their preferences and supplied assets.",
+      "path": "skills/brand-system/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/brand-system/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/brand-system/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "capture-context",
+      "group": "Context",
+      "description": "Turn supplied interviews, notes, writing samples and other source material into linked author context with traceable evidence.",
+      "path": "skills/capture-context/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/capture-context/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "content-strategy",
+      "group": "Content",
+      "description": "Define an author's content pillars, topics, subtopics and funnel roles from their audience, evidence, goals and offer.",
+      "path": "skills/content-strategy/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/content-strategy/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "content-waterfall",
+      "group": "Content waterfall",
+      "description": "Run a weekly content waterfall: find the idea of the week from what is hot on YouTube, X and LinkedIn, make 1 or 2 long videos, grow each video's 3 roots into a newsletter, an X Article, posts and short-form on every platform, ship the week and turn the engagers into conversations. Use when the author gives the idea of the week, wants posts or a newsletter from a video, hands over a recording or YouTube link, or asks to repurpose. Orchestrates the stage skills.",
+      "path": "skills/content-waterfall/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/content-waterfall/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/content-waterfall/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/content-waterfall/SKILL.md",
+          "treatment": "2026-11-23 refresh: generic method changes ported (1 or 2 video trunks, research before the cut, video card first, short-form storytelling, instagram-planner, shortform-platform-copy, content-review close); private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "diorama-3d",
+      "group": "Visuals",
+      "description": "Build a 3D diorama graphic in three.js that tells a system as a place (a room, a factory floor, a machine line), with the roles and tools as glossy toys, labels projected from 3D, a 2-second build-in and a seamless loop, exported as a 1080 x 1350 still, MP4 and GIF. Use for a 3D or animated system graphic for a post or lead magnet; flat posters stay in graphics-designer and editable process maps in flowchart.",
+      "path": "skills/diorama-3d/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "814f74f3ccf18c293142a184d413525d8633fc53",
+          "path": "personal-brand/.agents/skills/diorama-3d/SKILL.md",
+          "treatment": "rewritten as a template: the author's palette, photo and copy as placeholders, own renderer, Tim's verdicts generalised; three.js vendored under MIT"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-20; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "flowchart",
+      "group": "Visuals",
+      "description": "Create editable flowcharts, system maps and funnels with semantic icons, structured operation cards, distinct skill and decision shapes, and verified routing.",
+      "path": "skills/flowchart/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/flowchart/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "graphics-designer",
+      "group": "Visuals",
+      "description": "Create an individual graphic, carousel or banner using the client's supplied visual rules, or a neutral unbranded layout when requested.",
+      "path": "skills/graphics-designer/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/graphics-designer/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        },
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/graphics-designer/SKILL.md",
+          "treatment": "merged into generic procedure"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/graphics-designer/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "launch-video",
+      "group": "Media",
+      "description": "Create a product launch video from a truthful beat script, available assets and a reproducible motion project.",
+      "path": "skills/launch-video/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/launch-video/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "lead-magnet-creator",
+      "group": "Content",
+      "description": "Build a complete, reusable lead magnet with a clear reader outcome, worked example, editable starting point and tested delivery path.",
+      "path": "skills/lead-magnet-creator/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/lead-magnet-creator/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "lead-magnet-delivery",
+      "group": "Content waterfall",
+      "description": "Turn a LinkedIn lead-magnet post (\"comment KEYWORD and I'll send it\") into automatic delivery on OXYGEN. Every commenter who asks gets a DM with the link and a public \"Sent it over:)\" reply; 2nd-degree commenters are asked to connect first; nobody is messaged twice. Use when a lead-magnet post is live and the author asks to set up delivery or send the resource to commenters.",
+      "path": "skills/lead-magnet-delivery/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/lead-magnet-delivery/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/lead-magnet-delivery/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "linkedin-article-adapter",
+      "group": "Content waterfall",
+      "description": "Adapt a finished X Article into a native LinkedIn article while preserving its text and inline figures, recompose the cover at LinkedIn's article ratio, and prepare a numbered upload folder plus a short post to share it. Use after x-article-writer when the author wants the same article on LinkedIn.",
+      "path": "skills/linkedin-article-adapter/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/linkedin-article-adapter/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics, verdicts and workspace paths removed; ids from a git-ignored config; kit skill names and context paths"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-20; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "linkedin-copywriter",
+      "group": "Content",
+      "description": "Draft or edit one LinkedIn post using the author's context, best-performing posts, factual sources and intended funnel job, structured to skim and run through a slop pass before delivery.",
+      "path": "skills/linkedin-copywriter/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/linkedin-copywriter/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        },
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/linkedin-copywriter/SKILL.md",
+          "treatment": "merged into generic procedure"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/linkedin-copywriter/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/linkedin-copywriter/SKILL.md",
+          "treatment": "2026-11-23 refresh: best-post calibration, stance check, structure first, line-break rules, hook and re-hook spacing, lead-magnet text points to the graphic, X-to-LinkedIn adaptation, verified tags, slop pass; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "linkedin-engage",
+      "group": "Engagement",
+      "description": "Find fresh posts from the author's LinkedIn watchlist through OXYGEN's managed scraper, draft 1 or 2 natural comments each where the author has a real receipt, and publish a Copy & open queue page that learns from what they actually post. Use for a LinkedIn comment round or to grow reach through comments; it never comments, likes or messages on its own.",
+      "path": "skills/linkedin-engage/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/linkedin-engage/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics, verdicts and workspace paths removed; ids from a git-ignored config; kit skill names and context paths"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-20; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "linkedin-hook-writer",
+      "group": "Content waterfall",
+      "description": "Write, revise or compare LinkedIn hooks in the author's voice, with measured character counts and mobile-first opening budgets. Use for hook options, first-line edits, or the opening pass inside linkedin-copywriter.",
+      "path": "skills/linkedin-hook-writer/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/linkedin-hook-writer/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/linkedin-hook-writer/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/linkedin-hook-writer/SKILL.md",
+          "treatment": "2026-11-23 refresh: measured hook data first, short claim line 1, empty line between hook and re-hook inside the budget, slop pass on every option"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "linkedin-unibox-reply",
+      "group": "Content waterfall",
+      "description": "Draft LinkedIn DM replies in the author's voice for Unibox triage and 1:1 follow-ups, one at a time, and never send without the author's yes. Use to triage interested or unanswered LinkedIn threads, draft a DM reply, or rewrite a generic suggested reply into the author's voice.",
+      "path": "skills/linkedin-unibox-reply/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/linkedin-unibox-reply/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": ".agents/skills/linkedin-reply-manager/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "long-form",
+      "group": "Content",
+      "description": "Turn a sourced idea into an article or essay with a clear argument, useful examples and traceable factual claims.",
+      "path": "skills/long-form/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/long-form/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "longform-edit",
+      "group": "Content waterfall",
+      "description": "Edit a long-form YouTube recording into a finished upload, usually a designed talking-head intro with proof graphics followed by a clean, clip-only screen tutorial. Use when a video needs more than a plain cut: an animated intro, numbers shown when they are said, or a few motion graphics.",
+      "path": "skills/longform-edit/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/longform-edit/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/longform-edit/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "manim-video",
+      "group": "Media",
+      "description": "Create an explanatory animation in Manim from a precise concept, scene plan and verified local renderer.",
+      "path": "skills/manim-video/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/video-use/skills/manim-video/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "newsletter-writer",
+      "group": "Content",
+      "description": "Write a newsletter issue in the author's voice from a video, post or other source, with one reader takeaway. Holds the default shape for turning a YouTube video into an email, the HTML and plain-text build, validation and a draft that waits for the author's go.",
+      "path": "skills/newsletter-writer/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/newsletter-writer/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/resend-broadcast/SKILL.md",
+          "treatment": "2026-11-23 refresh: video-to-newsletter shape and generic build, validate and draft method; brand, sender, list, scripts and credentials left out"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/content-waterfall/SKILL.md",
+          "treatment": "2026-11-23 refresh: video-to-newsletter shape and generic build, validate and draft method; brand, sender, list, scripts and credentials left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "oxygen-linkedin-marketing",
+      "group": "OXYGEN",
+      "description": "Run OXYGEN LinkedIn content and warm-signal motions through Posts, Publishing, Signals, Tables and bounded Sequences.",
+      "path": "skills/oxygen-linkedin-marketing/SKILL.md",
+      "sources": [
+        {
+          "distribution": "OXYGEN CLI skill catalog",
+          "command": "oxygen skills get oxygen-linkedin-marketing --json",
+          "retrieved": "2026-09-14",
+          "cli_version": "1.927.2",
+          "source_content_sha256": "7b2fc6139875e6ce9eb4a34724f2838a54cf415719a07d9c465863f6d0ce2cc3",
+          "treatment": "adapted for this kit; private provenance markers, vendor runbooks and unavailable local references excluded"
+        },
+        {
+          "distribution": "LinkedIn Pipeline Kit update",
+          "retrieved": "2026-09-17",
+          "treatment": "Added native Profile Watcher and separate qualification routing; CLI 1.982.3 watcher and column help checked; links target bundled LinkedIn guides."
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "oxygen-quickstart",
+      "group": "OXYGEN",
+      "description": "Connect LinkedIn Funnel to the reader's OXYGEN workspace and prepare a native Profile Watcher preview using current command schemas.",
+      "path": "skills/oxygen-quickstart/SKILL.md",
+      "sources": [
+        {
+          "distribution": "OXYGEN CLI skill catalog",
+          "command": "oxygen skills get oxygen-quickstart --json",
+          "retrieved": "2026-09-14",
+          "cli_version": "1.927.2",
+          "source_content_sha256": "ee8b12bd5a9da3c0b3392af996692e54b8a5b897df4db565e222474dc88c85ef",
+          "treatment": "adapted for this kit; private provenance markers, vendor runbooks and unavailable local references excluded"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "oxygen-sequencer",
+      "group": "OXYGEN",
+      "description": "Operate native OXYGEN Sequences for new conversations and outreach cadence, including sender readiness, previews, enrollment, dispatch and recovery.",
+      "path": "skills/oxygen-sequencer/SKILL.md",
+      "sources": [
+        {
+          "distribution": "OXYGEN CLI skill catalog",
+          "command": "oxygen skills get oxygen-sequencer --json",
+          "retrieved": "2026-09-14",
+          "cli_version": "1.927.2",
+          "source_content_sha256": "a9218e1d989b1acad44ad65a226c2da37f45a575556329bc85a33cb07d595f4f",
+          "treatment": "adapted for this kit; private provenance markers, vendor runbooks and unavailable local references excluded"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "oxygen-unibox",
+      "group": "OXYGEN",
+      "description": "Triage OXYGEN Messages and Unibox conversations, prepare grounded replies and send only within the user's specified account and thread scope.",
+      "path": "skills/oxygen-unibox/SKILL.md",
+      "sources": [
+        {
+          "distribution": "OXYGEN CLI skill catalog",
+          "command": "oxygen skills get oxygen-unibox --json",
+          "retrieved": "2026-09-14",
+          "cli_version": "1.927.2",
+          "source_content_sha256": "88422c7caae2c30178293bd1226e14896bf781a6beb248db8cdeeb8f35a8ca2b",
+          "treatment": "adapted for this kit; private provenance markers, vendor runbooks and unavailable local references excluded"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "qmd",
+      "group": "Context",
+      "description": "Search and retrieve this repository's author context with optional qmd, using an isolated index for each client folder.",
+      "path": "skills/qmd/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/qmd/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "repurpose-content",
+      "group": "Content",
+      "description": "Turn a video transcript, interview, newsletter, talk or other long source into distinct content pieces or visual briefs by harvesting the ideas that stand on their own, while preserving its facts and voice.",
+      "path": "skills/repurpose-content/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/repurpose-content/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        },
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/repurpose/SKILL.md",
+          "treatment": "merged into generic procedure"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/content-waterfall/SKILL.md",
+          "treatment": "2026-11-23 refresh: transcript harvest from the content waterfall (7 idea types, stand-on-its-own test, routing, funnel job before drafting, source-to-piece map)"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "researcher",
+      "group": "Content",
+      "description": "Research a content or GTM question using primary evidence and return a source-backed brief with implications and open questions.",
+      "path": "skills/researcher/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/researcher/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "setup-workspace",
+      "group": "Context",
+      "description": "Initialize this content workspace for a new author, including local preferences and optional Notion or local search setup.",
+      "path": "skills/setup-workspace/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/setup-workspace/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "shorts-audio",
+      "group": "Media",
+      "description": "Improve recorded speech using measured levels, restrained noise treatment and listening comparisons against the source.",
+      "path": "skills/shorts-audio/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/shorts-audio/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "shorts-cut",
+      "group": "Media",
+      "description": "Select complete takes and remove false starts or dead air while preserving speech meaning and word boundaries.",
+      "path": "skills/shorts-cut/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/shorts-cut/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "shorts-edit",
+      "group": "Media",
+      "description": "Turn raw talking-head recordings into finished shorts using reviewed take selection, audio, captions, cue-based graphics and final QA.",
+      "path": "skills/shorts-edit/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/shorts-edit/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "shorts-motion",
+      "group": "Media",
+      "description": "Add readable, cue-aligned graphics to a short without obscuring the speaker, captions or the meaning of the footage.",
+      "path": "skills/shorts-motion/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/shorts-motion/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "shorts-qa",
+      "group": "Media",
+      "description": "Verify an edited video for complete speech, correct captions, synchronized graphics, audio integrity, image quality and playback.",
+      "path": "skills/shorts-qa/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/shorts-qa/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "talking-head-video-cut",
+      "group": "Content waterfall",
+      "description": "Cut and merge raw OBS or screen-recorded talking-head clips by selecting complete takes, trimming dead air and setup transitions, preserving the native picture, and QAing every join. Use for \"remove the pauses\", \"cut the false starts\", \"just cut and merge\" or a clean long-form YouTube cut.",
+      "path": "skills/talking-head-video-cut/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/talking-head-video-cut/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "video-editor",
+      "group": "Media",
+      "description": "Turn a raw talking-head or screen-demo recording, or a short, into a publish-ready edit in 1 run, in a clean caption style (off-white word-by-word captions, serif payoffs, interludes, hard reframes, no boxes), with overlays timed to the spoken word, -14 LUFS audio, an editable DaVinci Resolve timeline and a QA sheet. Use for \"edit this video\", \"make it publish ready\" or \"add captions\"; it uses talking-head-video-cut for the cut and its bundled Remotion overlay kit for graphics.",
+      "path": "skills/video-editor/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/video-editor/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics, verdicts and workspace paths removed; ids from a git-ignored config; kit skill names and context paths"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-20; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "video-use",
+      "group": "Media",
+      "description": "Edit a supplied video through a source-preserving transcript, timeline and visual review workflow using available rendering tools.",
+      "path": "skills/video-use/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/video-use/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "voice-calibration",
+      "group": "Context",
+      "description": "Build or refine an author's writing guide from their own writing samples and edits, without importing another creator's voice.",
+      "path": "skills/voice-calibration/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/voice-calibration/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "week-posts",
+      "group": "Content",
+      "description": "Plan and draft a week of content using the author's configured pillars, source material, voice, cadence and optional Notion board.",
+      "path": "skills/week-posts/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/content-engine-template",
+          "revision": "17eb37ada46ceb2193f76eaae3658b230ed4a56d",
+          "path": ".agents/skills/week-posts/SKILL.md",
+          "treatment": "adapted context paths; retained generic procedure"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/week-posts/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "x-article-writer",
+      "group": "Content waterfall",
+      "description": "Write or revise a compact native X Article in the author's voice from their newsletter, framework, posts or lead magnet, with the strongest supported result first and useful graphics placed where they explain the argument. Also writes the X post that announces a video. Use for X Articles and illustrated long posts on X; use x-copywriter or x-planner for ordinary X posts.",
+      "path": "skills/x-article-writer/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/x-article-writer/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/x-article-writer/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/x-article-writer/SKILL.md",
+          "treatment": "2026-11-23 refresh: results-scope rule, write-like-their-LinkedIn-posts structure, simple-cover default; personal examples, dated quotes and cover references left out"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "x-copywriter",
+      "group": "Content",
+      "description": "Write or rewrite the author's X posts the way they actually write, including the X version of a LinkedIn post, intro and progress posts, quote posts and high-value threads. A post the author wrote themselves goes out exactly as written. Use for any X copy; x-planner decides what goes out and when, x-article-writer writes X Articles, x-engage writes replies under other people's posts.",
+      "path": "skills/x-copywriter/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/x-copywriter/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/x-copywriter/SKILL.md",
+          "treatment": "2026-11-23 refresh: rebuilt from the personal-brand skill (author's own writing as the model, LinkedIn-to-X rewrite, verbatim own posts, tags, quote and intro posts, thread shape); people, metrics, IDs and verdict quotes left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "x-engage",
+      "group": "Engagement",
+      "description": "Find fresh posts from the author's X watchlist through their OXYGEN X connection, draft 1 short reply each where the author has a real practice or result to add, and publish a Reply on X queue page that learns from what they actually post. Use for a daily X reply round or to grow reach through replies; it never posts, likes or follows on its own.",
+      "path": "skills/x-engage/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/x-engage/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics, verdicts and workspace paths removed; ids from a git-ignored config; kit skill names and context paths"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-20; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "x-planner",
+      "group": "Content waterfall",
+      "description": "Plan the author's X posts together with them, day by day, from 3 lanes (LinkedIn posts repurposed for X, native posts from what is going viral in their niche, and their own launches, videos and assets). Presents a slate for the author to pick and cut, drafts the picks with x-copywriter, puts them on the board, schedules on their go and records their verdicts. Use when planning X for the week, when the author wants X posts from LinkedIn posts, trends or videos, or when the content waterfall hands over micro posts and chapter threads.",
+      "path": "skills/x-planner/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/x-planner/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/x-planner/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/x-planner/SKILL.md",
+          "treatment": "2026-11-23 refresh: generic method changes ported (x-copywriter drafting, daily shape, high-value threads, grouped multi-platform posts, comment gates on X); private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "x-research",
+      "group": "Content",
+      "description": "Research X posts and conversations in the author's niche and turn the strongest ones into sourced content ideas and angles the author can support with their own evidence. Use for niche trend scans, finding strong posts, creator research or building an X creator watchlist; it produces research briefs, not published posts.",
+      "path": "skills/x-research/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/x-research/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics, verdicts and workspace paths removed; ids from a git-ignored config; kit skill names and context paths"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-20; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "youtube-description",
+      "group": "Media",
+      "description": "Create a YouTube description, resource links and chapters from the actual final video or timestamped transcript.",
+      "path": "skills/youtube-description/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/youtube-description/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/youtube-description/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "youtube-publisher",
+      "group": "Media",
+      "description": "Upload or update a video on the user's confirmed YouTube channel with verified metadata, processing state and requested visibility.",
+      "path": "skills/youtube-publisher/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/youtube-publisher/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "youtube-script",
+      "group": "Media",
+      "description": "Write a recordable YouTube script with a clear viewer promise, evidence, demo beats and a truthful payoff.",
+      "path": "skills/youtube-script/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/youtube-script/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "youtube-thumbnail",
+      "group": "Media",
+      "description": "Design a legible YouTube thumbnail whose visual promise is supported by the actual video.",
+      "path": "skills/youtube-thumbnail/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/content-vault",
+          "revision": "848abc38d4b733ebf704f5c5ff8486f3e2908412",
+          "path": "skills/youtube-thumbnail/SKILL.md",
+          "treatment": "rewritten portable procedure; no missing helper claims"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/youtube-thumbnail/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "youtube-thumbnail-outlier-research",
+      "group": "Content waterfall",
+      "description": "Research high-performing YouTube thumbnails in the author's niche, extract the patterns to borrow or avoid, and brief thumbnail concepts before rendering. Use when choosing a thumbnail direction or before youtube-thumbnail renders.",
+      "path": "skills/youtube-thumbnail-outlier-research/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/youtube-thumbnail-outlier-research/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "youtube-title-outlier-packaging",
+      "group": "Content waterfall",
+      "description": "Find YouTube packaging outliers in the author's niche, draft 2 A/B titles from proven structures with every claim marked, and brief thumbnail concepts. Use when choosing or split-testing a YouTube title or packaging a video before recording.",
+      "path": "skills/youtube-title-outlier-packaging/SKILL.md",
+      "sources": [
+        {
+          "repo": "timscheuerai/personal-brand",
+          "revision": "66436597ada52c78d97391d59c207f5fa32ad95b",
+          "path": ".agents/skills/youtube-title-outlier-packaging/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics and workspace paths removed; kit skill names and context paths"
+        },
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/youtube-title-outlier-packaging/SKILL.md",
+          "treatment": "2026-10-20 refresh: generic method changes ported; private IDs, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-05 with the content waterfall guide; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "youtube-video-research",
+      "group": "Content waterfall",
+      "description": "Decide the author's next YouTube video before they record it, in 3 gates. An idea found depth-first inside their niche (a wave that is hot now, applied to their audience's outcome while the niche angle is still open), packaging proven by outliers in other niches, and the first 60 seconds scripted word for word. Ends in a go or no-go scorecard and logs every upload in a channel ledger. Use for \"what should my next video be\", \"is this a good video idea\", \"validate this title or thumbnail\" or \"script the intro\".",
+      "path": "skills/youtube-video-research/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "d676524b37d10ece0f12a55f4b51e754e486fb73",
+          "path": "personal-brand/.agents/skills/youtube-video-research/SKILL.md",
+          "treatment": "rewritten as a template: private IDs, people, metrics, verdicts and workspace paths removed; ids from a git-ignored config; kit skill names and context paths"
+        }
+      ],
+      "template_adaptation": "Added 2026-10-20; references kit skills, guides and context/ files."
+    },
+    {
+      "name": "shortform-platform-copy",
+      "group": "Content waterfall",
+      "description": "Write platform-specific LinkedIn, X, Instagram Reel and YouTube Shorts copy for the author's short videos from the video and their supplied facts, then put the short on their scheduler with a cover on every channel that takes one. Use when preparing, adapting, uploading or scheduling a short for several social platforms.",
+      "path": "skills/shortform-platform-copy/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/shortform-platform-copy/SKILL.md",
+          "treatment": "2026-11-23 new port: 4 platform versions, Instagram caption rules, a cover on every channel, 1 grouped post, no library music on YouTube; private connection IDs, CLI flags, people, metrics and verdicts left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "content-review",
+      "group": "Content waterfall",
+      "description": "Review the author's published content, platform performance and production workflow, then turn the evidence into the next experiment. Use for a YouTube review, a content retrospective, why a piece underperformed, the close of a content waterfall or a review across platforms. YouTube has the detailed collection workflow; LinkedIn, X and newsletters share the review framework. For researching the next video, use youtube-video-research.",
+      "path": "skills/content-review/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/content-review/SKILL.md",
+          "treatment": "2026-11-23 new port: framework, report shape and YouTube reference kept; private channel ID, credentials, local scripts and baseline pages replaced with generic steps"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    },
+    {
+      "name": "instagram-planner",
+      "group": "Content waterfall",
+      "description": "Plan the author's Instagram week with them and shape each piece into a proper format. Checks that the 3 format families (talking reel, non-talking reel, carousel) are all covered, picks a sub-format per idea, writes the hook (type, wider angle, visual hook), the problem-pursuit-payoff beats, the b-roll shot list and the caption plan, and puts each pick on the content board. Use for \"plan Instagram\", \"reels for this week\", \"make this a reel\", \"make this a carousel\", \"which format\", \"b-roll list\" or \"shot list\". Not for the edit itself (video-editor, shorts-edit), the final platform copy and scheduling (shortform-platform-copy) or carousel rendering (graphics-designer).",
+      "path": "skills/instagram-planner/SKILL.md",
+      "sources": [
+        {
+          "repo": "OXYGEN-CRO/oxygen-knowledge",
+          "revision": "09a9656a4c9453475ff452763710e98658fc0568",
+          "path": "personal-brand/.agents/skills/instagram-planner/SKILL.md",
+          "treatment": "2026-11-23 new port: format families, sub-format table, planning session, brief and b-roll method kept; goals, people, local paths, shoot inventory and verdict history left out"
+        }
+      ],
+      "template_adaptation": "Published in the LinkedIn Funnel skill directory; workflow helpers adapted to the focused guide."
+    }
+  ]
+}
